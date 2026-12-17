@@ -3,3 +3,6 @@ ipykernel==7.1.0
 nbclient==0.10.2
 matplotlib==3.10.8
 pymorphy3==2.0.6
+numpy==2.2.6
+scikit-learn==1.7.2
+gensim==4.4.0
