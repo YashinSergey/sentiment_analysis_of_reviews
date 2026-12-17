@@ -5,4 +5,4 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-restaurants_reviews.jsonl
+/data/raw/
