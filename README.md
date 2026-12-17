@@ -13,4 +13,4 @@
 
 ## Запуск
 
-Установите зависимости командой `python -m pip install -r requirements.txt` и выполните [ноутбук](notebook/reviews.ipynb) сверху вниз. При первом запуске ноутбук скачает датасет в `data/raw/`.
+Установите зависимости командой `python -m pip install -r requirements.txt` и выполните [ноутбук](notebook/sentiment_analysis_of_reviews.ipynb) сверху вниз. При первом запуске ноутбук скачает датасет в `data/raw/`.
