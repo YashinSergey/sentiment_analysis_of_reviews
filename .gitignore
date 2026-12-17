@@ -1,0 +1,8 @@
+.idea/
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+restaurants_reviews.jsonl
